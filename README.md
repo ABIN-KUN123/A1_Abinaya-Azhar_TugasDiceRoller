@@ -17,4 +17,4 @@ Aplikasi Android sederhana untuk mensimulasikan lemparan dadu secara digital. Pe
 - Jetpack Compose / XML Layout (sesuaikan dengan proyek)
 - Android SDK
 
-## 📂 Struktur Proyek
+
